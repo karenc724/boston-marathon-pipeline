@@ -1,0 +1,18 @@
+# Credentials — never commit these
+.env
+
+# Data files — too large for GitHub
+data/raw/
+data/processed/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Mac system files
+.DS_Store
+
+# Logs
+pipeline.log

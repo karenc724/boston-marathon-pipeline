@@ -1,0 +1,11 @@
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+pandas>=2.1.0
+pdfplumber>=0.10.0
+snowflake-connector-python>=3.5.0
+tqdm>=4.66.0
+click>=8.1.0
+python-dotenv>=1.0.0
+tenacity>=8.2.0        # Retry logic for scraping
+ratelimit>=2.2.1       # Rate limiting for polite scraping
