@@ -1,0 +1,37 @@
+version: 2
+
+models:
+  - name: stg_results
+    description: "Cleaned Boston Marathon finisher results 1897-2018"
+    columns:
+      - name: race_year
+        description: "Calendar year of the race"
+        tests:
+          - not_null
+      - name: gender
+        description: "Runner gender M or F"
+        tests:
+          - accepted_values:
+              values: ['M', 'F']
+      - name: official_time_seconds
+        description: "Finish time in seconds"
+        tests:
+          - not_null
+
+  - name: stg_weather
+    description: "Race day weather conditions 1940-2018"
+    columns:
+      - name: race_year
+        description: "Calendar year of the race"
+        tests:
+          - not_null
+          - unique
+      - name: wbgt_f
+        description: "Wet Bulb Globe Temperature in Fahrenheit"
+        tests:
+          - not_null
+      - name: difficulty_category
+        description: "WBGT-based difficulty rating"
+        tests:
+          - accepted_values:
+              values: ['Moderate', 'Hard', 'Very Hard', 'Oppressive']

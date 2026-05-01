@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: boston_marathon
+    database: BOSTON_MARATHON
+    schema: PUBLIC
+    tables:
+      - name: results
+      - name: race_weather_v2
